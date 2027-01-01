@@ -11,7 +11,7 @@ require (
 	github.com/elazarl/goproxy/ext v0.0.0-20220417044921-416226498f94
 	github.com/gorilla/websocket v1.5.3
 	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/gomega v1.47.7
 	google.golang.org/protobuf v1.36.12
 )
 
